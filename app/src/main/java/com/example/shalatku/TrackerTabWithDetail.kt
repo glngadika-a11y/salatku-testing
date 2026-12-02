@@ -6,7 +6,6 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.toRoute
-import com.example.shalatku.ui.screens.PrayerDetailScreen
 // TODO: sesuaikan import berikut dengan package asli di proyekmu
 // (hapus baris yang tidak perlu kalau class-nya sudah di package com.example.shalatku;
 //  TrackerScreen juga perlu di-import kalau ada di package lain)
