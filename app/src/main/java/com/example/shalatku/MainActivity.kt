@@ -90,12 +90,9 @@ fun ShalatkuApp(viewModel: SalatKuViewModel = viewModel()) {
                 modifier = contentModifier,
                 expanded = expanded
             )
-            1 -> TrackerScreen(
-                prayers = uiState.prayers,
-                donePrayers = uiState.donePrayers,
-                doneCount = uiState.doneCount,
-                onToggle = { viewModel.onEvent(SalatKuEvent.PrayerToggled(it)) },
-                onClear = { viewModel.onEvent(SalatKuEvent.PrayersCleared) },
+            1 -> TrackerTabWithDetail(
+                viewModel = viewModel,
+                uiState = uiState,
                 modifier = contentModifier
             )
             2 -> TasbihScreen(
